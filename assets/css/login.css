@@ -1,0 +1,56 @@
+body
+{
+    font-family: "Source Sans Pro", sans-serif;
+    line-height: 1.5;
+    color: #343531;
+    
+}
+.row
+{
+  
+   margin:3% 20%;
+    
+   
+}
+
+.container .row .col
+{
+    /*background-color: rgb(192, 100, 174);*/
+    font-weight:700;
+    font-size: x-large;
+    margin:0 20%;
+    border-radius: 10px;
+    box-shadow: 20px 34px 102px rgba(78, 4, 42, 0.12);
+    
+}
+
+
+.container .col label
+{
+    display: flex;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.container .col .form .inputs
+{
+    outline: none;
+    border:2px grey solid;
+    border-radius: 5px;
+    width: 100%;
+
+}
+.container .col .form .inputs[type="button"]
+{
+    margin-top: 20px;
+    width:20%;
+    padding: 1%;
+    border:none;
+    color:white;
+    font-weight: 300;
+    font-size:large;
+   
+}
+.container .col p
+{
+    font-size: small;
+}

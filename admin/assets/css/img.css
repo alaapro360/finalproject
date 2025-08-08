@@ -1,0 +1,27 @@
+#cont
+{
+    position: relative;
+    overflow: hidden;
+
+}
+.try 
+{
+    position:absolute;
+    bottom: 0;
+    outline: none;
+    color:transparent;
+    width: 100%;
+    left:20%;
+    padding: 15px 120px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.try::-webkit-file-upload-button
+{
+    visibility:hidden;
+}
+.try::file-selector-button
+{
+    visibility:hidden;
+}

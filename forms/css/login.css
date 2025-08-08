@@ -1,0 +1,80 @@
+.bodu
+{
+    background-color:rgba(3, 1, 13, 0.762);
+    
+}
+.container
+{
+  
+   margin:10% 20%;
+   /* border-radius: 10px;
+   box-shadow: 20px 34px 102px rgba(78, 4, 42, 0.12); */
+   
+   
+}
+.container .col
+{
+    background-color: white;
+    font-weight:700;
+   font-size: x-large;
+    /* margin:0 30%; */
+    margin:0 20%;
+    border-radius: 10px;
+    box-shadow: 20px 34px 102px rgba(78, 4, 42, 0.12);
+}
+/*
+.container .title
+{
+    position: relative;
+    
+}
+.container .col .title::after
+{
+    content:'';
+    width:80%;
+    height: 3px;
+    position: absolute;
+    background-color: rgba(83, 83, 161, 0.498);
+    bottom:5%;
+    left:50%;
+    transform: translateX(-50%);
+}*/
+/* .container .col label
+{
+
+    font-size: large;
+    font-weight: 600;
+    color: gray;
+
+    text-align:left;
+   
+} */
+.container .col label
+{
+    display: flex;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.container .col .form .inputs
+{
+    outline: none;
+    border:2px grey solid;
+    border-radius: 5px;
+    width: 100%;
+    /* text-align:start;
+    margin-left: -90px; */
+    /* background: red; */
+}
+.container .col .form .inputs[type="button"]
+{
+    margin-top: 20px;
+    width:100%;
+    border:none;
+    color:white;
+    font-weight: 700;
+    font-size: medium;
+}
+.container .col p
+{
+    font-size: small;
+}

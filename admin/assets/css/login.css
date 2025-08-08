@@ -1,0 +1,25 @@
+.content-wrapper
+{
+    position: relative;
+    flex-direction: row;
+   
+}
+.content-wrapper .row  .card
+{
+    position: absolute;
+    top:40vh;
+    left:50vw;
+    transform: translate(-50% ,-50% );
+    padding: 2% 5%;
+}
+.content-wrapper .row  .card 
+{
+    max-width:max-content;
+
+}
+.content-wrapper .row  .card .card-header h5
+{
+    font-size:x-large;
+    font-weight: 600;
+
+}
